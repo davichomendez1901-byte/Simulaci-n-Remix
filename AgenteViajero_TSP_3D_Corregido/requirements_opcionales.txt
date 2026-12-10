@@ -1,0 +1,1 @@
+matplotlib>=3.7  # solo necesario para regenerar graficas PNG; el solver no requiere pip

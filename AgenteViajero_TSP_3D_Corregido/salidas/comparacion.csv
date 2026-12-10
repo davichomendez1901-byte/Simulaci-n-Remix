@@ -1,0 +1,10 @@
+metrica,valor
+rutas_enumeradas,24
+ruta_optima,A-B-C-D-E-A
+distancia_optima_km,31.377990017664
+media_teorica_km,36.171335597633
+desviacion_teorica_km,2.634092486975
+media_mc_km,36.186375491391
+desviacion_mc_km,2.587024846413
+error_relativo_media_mc_pct,0.04157959
+simulaciones_mc,2000
